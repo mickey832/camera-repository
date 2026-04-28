@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CameraStore | Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <div class="logo">
+            <h1>📷 CameraStore</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart (<span id="cartCount4">0</span>)</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</div>
+
+<div class="cart-page">
+    <h2>Your Shopping Cart</h2>
+    <div id="cartItems"></div>
+    <div class="cart-total" id="cartTotal"></div>
+    <button class="btn" onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 CameraStore. All rights reserved.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
